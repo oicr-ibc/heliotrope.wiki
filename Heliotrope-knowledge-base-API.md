@@ -1,8 +1,6 @@
---- Heliotrope knowledge base API v1 ---
-
-Returns information about a named gene
-
 __GET__ `/knowledge/api/genes/FGFR1`
+
+Returns information about a named gene. The majority of the data is under `data.sections`, keyed by a section name. 
 
 ```json
 {  
