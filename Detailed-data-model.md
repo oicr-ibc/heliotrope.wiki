@@ -10,6 +10,7 @@ This is stored in `sections.positions.data`, and is a list of objects with the f
  * **strand** - integer - the strand, either +1 or -1
  * **cdsPosition** - integer - the start of the variant as a coding position
  * **codon** - integer - the start of the variant as a codon number
+ * **exon** - integer - the exon number
  * **HGVSc** - string - the variant in HGVS nomenclature, DNA system
  * **HGVSp** - string - the variant in HGVS nomenclature, amino-acid system
  * **HGVSpr** - string - the variant in HGVS nomenclature, amino-acid system, using letters instead of codes
