@@ -7,6 +7,7 @@ This is stored in `sections.positions.data`, and is a list of objects with the f
  * **start** - integer - the start position on the chromosome
  * **stop** - integer - the stop position on the chromosome
  * **chromosome** - string - the chromosome name, i.e., 1-22, X, Y, ...
+ * **strand** - integer - the strand, either +1 or -1
  * **cdsPosition** - integer - the start of the variant as a coding position
  * **codon** - integer - the start of the variant as a codon number
  * **HGVSc** - string - the variant in HGVS nomenclature, DNA system
