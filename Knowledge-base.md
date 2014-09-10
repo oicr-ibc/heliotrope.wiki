@@ -2,7 +2,7 @@
 
 A complete knowledge base can be downloaded from the following URL:
 
-* https://googledrive.com/host/0B75vAAGHtrjaRGdaQV8wX3VrNVE/heliotrope-dump-1.3.tar.xz
+* https://googledrive.com/host/0B75vAAGHtrjaRGdaQV8wX3VrNVE/heliotrope-dump-1.3.tar.bz2
 
 This is based on the following data sources:
 
