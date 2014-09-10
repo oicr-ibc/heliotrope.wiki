@@ -12,3 +12,5 @@ This is based on the following data sources:
 * Sanger Cancer Gene Census - release date: 2014-06-02, retrieved: 2014-08-08
 
 It covers 33,579 genes and 1,103,891 amino-acid-level variants. 
+
+If you use the [oicr-ibc/heliotrope-vagrant-demo](https://github.com/oicr-ibc/heliotrope-vagrant-demo) repository, this is automatically downloaded and installed.
