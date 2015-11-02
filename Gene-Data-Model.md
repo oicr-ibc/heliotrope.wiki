@@ -8,6 +8,28 @@ The gene data model is fairly complex, and hierarchical, as is the nature with a
  * `transcripts` - collection of **GeneTranscript** records
  * `description` - a **GeneDescription** record
 
+
+### Variants
+
+ * `gene` - e.g., "ENSG00000186092"
+ * `transcript` - e.g., "ENST00000335137
+ * `position` - e.g., 69345
+ * `genomicPositionStart` - e.g., 69345
+ * `referenceAllele` - e.g., "C"
+ * `codonStart`  - e.g., 85
+ * `codonStop` - e.g., 85
+ * `cdsPositionStart` - e.g., 255
+ * `cdsPositionStop` - e.g., 255
+ * `strand` - e.g., 1
+ * `HGVSc` - e.g., "c.255C>A"
+ * `HGVSpr` - e.g., "p.I85I",
+ * `exon` - e.g., 1
+ * `variantAllele` - e.g., "A"
+ * `HGVSp` - e.g., "p.Ile85Ile"
+ * `geneSymbol` - e.g., "OR4F5"
+ * `chromosome` - e.g., "1"
+
+
 ### GeneTranscript
 
  * `id` - e.g., "ENST00000425967"
