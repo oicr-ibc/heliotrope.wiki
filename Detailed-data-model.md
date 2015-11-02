@@ -9,6 +9,10 @@ Heliotrope uses a document-oriented database, MongoDB, because of its schema-les
 * statistics - precomputed statistical results slow to calculate dynamically, e.g., the primary gene frequencies
 * variantRecords - sample-level variant occurrences, used to generate frequency information (mainly from COSMIC)
 
+## Genes
+
+See the [gene data model page](GeneDataModel)
+
 ## Variants
 
 ### Positions
