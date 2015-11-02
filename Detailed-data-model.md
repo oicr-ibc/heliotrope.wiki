@@ -11,7 +11,7 @@ Heliotrope uses a document-oriented database, MongoDB, because of its schema-les
 
 ## Genes
 
-See the [gene data model page](GeneDataModel)
+See the [gene data model page](Gene Data Model)
 
 ## Variants
 
